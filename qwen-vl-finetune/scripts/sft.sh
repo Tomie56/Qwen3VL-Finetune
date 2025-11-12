@@ -9,22 +9,23 @@ NNODES=${WORLD_SIZE:-1}
 deepspeed=./scripts/zero3.json
 
 # Model configuration
-llm=Qwen/Qwen2.5-VL-3B-Instruct  # Using HuggingFace model ID
+# llm=Qwen/Qwen3-VL-3B-Instruct  # Using HuggingFace model ID
+llm=/mnt/afs/jingjinhao/project/Qwen3-VL/qwen-vl-finetune/Qwen3-VL-8B-Thinking  # Local path to the model
 
 # Training hyperparameters
 lr=2e-7
-batch_size=4
+batch_size=1
 grad_accum_steps=4
 
 # Training entry point
 entry_file=qwenvl/train/train_qwen.py
 
 # Dataset configuration (replace with public dataset names)
-datasets=public_dataset1,public_dataset2
+datasets=MathGeo
 
 # Output configuration
-run_name="qwen2vl-baseline"
-output_dir=./output
+run_name="qwen3vl-8B-Thinking-sft-100"
+output_dir=./models_251112/${run_name}
 
 # Training arguments
 args="
@@ -33,11 +34,11 @@ args="
     --dataset_use ${datasets} \
     --data_flatten True \
     --tune_mm_vision False \
-    --tune_mm_mlp True \
+    --tune_mm_mlp False \
     --tune_mm_llm True \
     --bf16 \
     --output_dir ${output_dir} \
-    --num_train_epochs 0.5 \
+    --num_train_epochs 3 \
     --per_device_train_batch_size ${batch_size} \
     --per_device_eval_batch_size $((batch_size*2)) \
     --gradient_accumulation_steps ${grad_accum_steps} \
@@ -53,7 +54,7 @@ args="
     --max_grad_norm 1 \
     --lr_scheduler_type "cosine" \
     --logging_steps 1 \
-    --model_max_length 8192 \
+    --model_max_length 32768 \
     --gradient_checkpointing True \
     --dataloader_num_workers 4 \
     --run_name ${run_name} \

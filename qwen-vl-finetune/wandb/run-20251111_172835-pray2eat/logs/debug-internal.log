@@ -1,0 +1,11 @@
+{"time":"2025-11-11T17:28:36.261042772+08:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-11T17:28:36.739480303+08:00","level":"INFO","msg":"stream: created new stream","id":"pray2eat"}
+{"time":"2025-11-11T17:28:36.739796585+08:00","level":"INFO","msg":"handler: started","stream_id":"pray2eat"}
+{"time":"2025-11-11T17:28:36.742485069+08:00","level":"INFO","msg":"stream: started","id":"pray2eat"}
+{"time":"2025-11-11T17:28:36.742498126+08:00","level":"INFO","msg":"writer: started","stream_id":"pray2eat"}
+{"time":"2025-11-11T17:28:36.742503813+08:00","level":"INFO","msg":"sender: started","stream_id":"pray2eat"}
+{"time":"2025-11-11T19:00:12.753044738+08:00","level":"INFO","msg":"stream: closing","id":"pray2eat"}
+{"time":"2025-11-11T19:00:14.643096881+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-11T19:00:14.938565187+08:00","level":"INFO","msg":"handler: closed","stream_id":"pray2eat"}
+{"time":"2025-11-11T19:00:14.94127408+08:00","level":"INFO","msg":"sender: closed","stream_id":"pray2eat"}
+{"time":"2025-11-11T19:00:14.941375881+08:00","level":"INFO","msg":"stream: closed","id":"pray2eat"}

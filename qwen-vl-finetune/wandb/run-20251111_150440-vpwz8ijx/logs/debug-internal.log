@@ -1,0 +1,7 @@
+{"time":"2025-11-11T15:04:41.484005304+08:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-11T15:04:41.967854487+08:00","level":"INFO","msg":"stream: created new stream","id":"vpwz8ijx"}
+{"time":"2025-11-11T15:04:41.968090381+08:00","level":"INFO","msg":"handler: started","stream_id":"vpwz8ijx"}
+{"time":"2025-11-11T15:04:41.974597536+08:00","level":"INFO","msg":"stream: started","id":"vpwz8ijx"}
+{"time":"2025-11-11T15:04:41.974610695+08:00","level":"INFO","msg":"writer: started","stream_id":"vpwz8ijx"}
+{"time":"2025-11-11T15:04:41.974622637+08:00","level":"INFO","msg":"sender: started","stream_id":"vpwz8ijx"}
+{"time":"2025-11-11T15:07:17.861846927+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/kawakamitomie56-chinese-university-of-hong-kong-shenzhen/huggingface/vpwz8ijx/file_stream\": dial tcp: lookup api.wandb.ai on 10.116.100.152:53: read udp 10.119.31.118:58351->10.116.100.152:53: i/o timeout"}

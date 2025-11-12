@@ -1,0 +1,12 @@
+{"time":"2025-11-11T11:48:23.39114326+08:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-11T11:48:23.879809902+08:00","level":"INFO","msg":"stream: created new stream","id":"54mlhs3q"}
+{"time":"2025-11-11T11:48:23.88019958+08:00","level":"INFO","msg":"handler: started","stream_id":"54mlhs3q"}
+{"time":"2025-11-11T11:48:23.883743146+08:00","level":"INFO","msg":"stream: started","id":"54mlhs3q"}
+{"time":"2025-11-11T11:48:23.883754244+08:00","level":"INFO","msg":"writer: started","stream_id":"54mlhs3q"}
+{"time":"2025-11-11T11:48:23.883761901+08:00","level":"INFO","msg":"sender: started","stream_id":"54mlhs3q"}
+{"time":"2025-11-11T13:05:25.363229923+08:00","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/kawakamitomie56-chinese-university-of-hong-kong-shenzhen/huggingface/54mlhs3q/file_stream","body":"\n<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=#000000 bgcolor=#ffffff>\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</h2>\n<h2></h2>\n</body></html>\n"}
+{"time":"2025-11-11T13:19:54.704089636+08:00","level":"INFO","msg":"stream: closing","id":"54mlhs3q"}
+{"time":"2025-11-11T13:19:56.452872698+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-11T13:19:56.782302011+08:00","level":"INFO","msg":"handler: closed","stream_id":"54mlhs3q"}
+{"time":"2025-11-11T13:19:56.784655577+08:00","level":"INFO","msg":"sender: closed","stream_id":"54mlhs3q"}
+{"time":"2025-11-11T13:19:56.784747565+08:00","level":"INFO","msg":"stream: closed","id":"54mlhs3q"}

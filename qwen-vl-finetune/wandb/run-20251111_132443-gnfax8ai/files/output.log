@@ -1,0 +1,12 @@
+  0%|                                                                                                                        | 0/441 [00:00<?, ?it/s]/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+  2%|█▉                                                                                                            | 8/441 [02:28<1:23:02, 11.51s/it]
+{'loss': 0.3285, 'grad_norm': 2.2360242454322306, 'learning_rate': 0.0, 'epoch': 0.01}
+{'loss': 0.3262, 'grad_norm': 2.3003941372426, 'learning_rate': 1.4285714285714284e-08, 'epoch': 0.01}
+{'loss': 0.3127, 'grad_norm': 1.6893071155628299, 'learning_rate': 2.857142857142857e-08, 'epoch': 0.02}
+{'loss': 0.3097, 'grad_norm': 1.956093620073712, 'learning_rate': 4.285714285714285e-08, 'epoch': 0.03}
+{'loss': 0.3039, 'grad_norm': 1.8486119671364898, 'learning_rate': 5.714285714285714e-08, 'epoch': 0.03}
+[2025-11-11 13:26:54,959] [WARNING] [stage3.py:2150:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 0.3147, 'grad_norm': 1.9715474174470888, 'learning_rate': 7.142857142857142e-08, 'epoch': 0.04}
+{'loss': 0.3224, 'grad_norm': 2.191073711825834, 'learning_rate': 8.57142857142857e-08, 'epoch': 0.05}
+{'loss': 0.3066, 'grad_norm': 2.0081779052800766, 'learning_rate': 1e-07, 'epoch': 0.05}

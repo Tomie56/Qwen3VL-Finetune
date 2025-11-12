@@ -1,0 +1,50 @@
+  0%|                                                                                                                            | 0/45 [00:00<?, ?it/s]/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+                                                                                                                                                        
+{'loss': 0.2829, 'grad_norm': 1.589234392284448, 'learning_rate': 0.0, 'epoch': 0.07}
+[2025-11-11 16:02:56,097] [WARNING] [stage3.py:2150:step] 2 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 0.2799, 'grad_norm': 1.2271299300252532, 'learning_rate': 1e-07, 'epoch': 0.14}
+{'loss': 0.281, 'grad_norm': 1.460850121984991, 'learning_rate': 2e-07, 'epoch': 0.2}
+{'loss': 0.2873, 'grad_norm': 1.4079699843237654, 'learning_rate': 1.9973322836635516e-07, 'epoch': 0.27}
+{'loss': 0.2933, 'grad_norm': 1.4038839562102585, 'learning_rate': 1.9893433680751103e-07, 'epoch': 0.34}
+{'loss': 0.2962, 'grad_norm': 1.6850418439812058, 'learning_rate': 1.976075877555927e-07, 'epoch': 0.41}
+{'loss': 0.277, 'grad_norm': 1.2304769538676403, 'learning_rate': 1.9576005999084056e-07, 'epoch': 0.47}
+{'loss': 0.3143, 'grad_norm': 1.561305909866952, 'learning_rate': 1.934016108732548e-07, 'epoch': 0.54}
+{'loss': 0.2847, 'grad_norm': 1.5434711850879281, 'learning_rate': 1.9054482374931466e-07, 'epoch': 0.61}
+{'loss': 0.2714, 'grad_norm': 1.5210976510808156, 'learning_rate': 1.8720494081438076e-07, 'epoch': 0.68}
+{'loss': 0.2757, 'grad_norm': 1.462229993189487, 'learning_rate': 1.8339978178898778e-07, 'epoch': 0.75}
+{'loss': 0.2853, 'grad_norm': 1.4358193896171823, 'learning_rate': 1.791496488429254e-07, 'epoch': 0.81}
+{'loss': 0.2805, 'grad_norm': 1.5702823012679559, 'learning_rate': 1.7447721827437817e-07, 'epoch': 0.88}
+{'loss': 0.2666, 'grad_norm': 1.3996500154105598, 'learning_rate': 1.694074195220634e-07, 'epoch': 0.95}
+{'loss': 0.2807, 'grad_norm': 1.370415056182602, 'learning_rate': 1.6396730215588912e-07, 'epoch': 1.0}
+{'loss': 0.2911, 'grad_norm': 1.5339642534341646, 'learning_rate': 1.581858915557953e-07, 'epoch': 1.07}
+{'loss': 0.2839, 'grad_norm': 1.3500443838362899, 'learning_rate': 1.5209403404879302e-07, 'epoch': 1.14}
+{'loss': 0.2792, 'grad_norm': 1.2198518546433446, 'learning_rate': 1.4572423233046385e-07, 'epoch': 1.2}
+{'loss': 0.2668, 'grad_norm': 1.3349770674336818, 'learning_rate': 1.3911047204901557e-07, 'epoch': 1.27}
+{'loss': 0.2743, 'grad_norm': 1.2965528138183242, 'learning_rate': 1.322880404771446e-07, 'epoch': 1.34}
+{'loss': 0.2724, 'grad_norm': 1.3978352636137843, 'learning_rate': 1.2529333823916806e-07, 'epoch': 1.41}
+{'loss': 0.2831, 'grad_norm': 1.3664315114560255, 'learning_rate': 1.1816368509794363e-07, 'epoch': 1.47}
+{'loss': 0.2683, 'grad_norm': 1.5097460398049944, 'learning_rate': 1.1093712083778746e-07, 'epoch': 1.54}
+{'loss': 0.2883, 'grad_norm': 1.3579153299609446, 'learning_rate': 1.036522023057659e-07, 'epoch': 1.61}
+{'loss': 0.2689, 'grad_norm': 1.1865471599214754, 'learning_rate': 9.63477976942341e-08, 'epoch': 1.68}
+{'loss': 0.2774, 'grad_norm': 1.3802030544140576, 'learning_rate': 8.906287916221257e-08, 'epoch': 1.75}
+{'loss': 0.2742, 'grad_norm': 1.0189804494476793, 'learning_rate': 8.183631490205636e-08, 'epoch': 1.81}
+{'loss': 0.2843, 'grad_norm': 1.374264351350922, 'learning_rate': 7.470666176083191e-08, 'epoch': 1.88}
+{'loss': 0.273, 'grad_norm': 1.4136219185049326, 'learning_rate': 6.77119595228554e-08, 'epoch': 1.95}
+{'loss': 0.2757, 'grad_norm': 1.2869915639005909, 'learning_rate': 6.088952795098441e-08, 'epoch': 2.0}
+{'loss': 0.269, 'grad_norm': 1.1612621381461092, 'learning_rate': 5.4275767669536145e-08, 'epoch': 2.07}
+{'loss': 0.2726, 'grad_norm': 1.2611321366922206, 'learning_rate': 4.7905965951206986e-08, 'epoch': 2.14}
+{'loss': 0.2856, 'grad_norm': 1.38611398471753, 'learning_rate': 4.181410844420473e-08, 'epoch': 2.2}
+{'loss': 0.2891, 'grad_norm': 1.4249868971640813, 'learning_rate': 3.603269784411089e-08, 'epoch': 2.27}
+{'loss': 0.2714, 'grad_norm': 1.2797753394445286, 'learning_rate': 3.05925804779366e-08, 'epoch': 2.34}
+{'loss': 0.2757, 'grad_norm': 1.2008311669876701, 'learning_rate': 2.552278172562181e-08, 'epoch': 2.41}
+{'loss': 0.2829, 'grad_norm': 1.2385698007915573, 'learning_rate': 2.0850351157074598e-08, 'epoch': 2.47}
+{'loss': 0.2891, 'grad_norm': 1.3941700935859684, 'learning_rate': 1.660021821101222e-08, 'epoch': 2.54}
+{'loss': 0.2835, 'grad_norm': 1.149062028077351, 'learning_rate': 1.2795059185619227e-08, 'epoch': 2.61}
+{'loss': 0.2892, 'grad_norm': 1.2599188888394448, 'learning_rate': 9.455176250685337e-09, 'epoch': 2.68}
+{'loss': 0.2811, 'grad_norm': 1.246675427147827, 'learning_rate': 6.598389126745207e-09, 'epoch': 2.75}
+{'loss': 0.2739, 'grad_norm': 1.1305259018822646, 'learning_rate': 4.239940009159415e-09, 'epoch': 2.81}
+{'loss': 0.2761, 'grad_norm': 1.1238171082883612, 'learning_rate': 2.3924122444072936e-09, 'epoch': 2.88}
+{'loss': 0.2738, 'grad_norm': 1.1607425070642723, 'learning_rate': 1.0656631924889746e-09, 'epoch': 2.95}
+{'loss': 0.288, 'grad_norm': 1.4324871219752076, 'learning_rate': 2.667716336448356e-10, 'epoch': 3.0}
+{'train_runtime': 791.9718, 'train_samples_per_second': 1.777, 'train_steps_per_second': 0.057, 'train_loss': 0.2804219749238756, 'epoch': 3.0}

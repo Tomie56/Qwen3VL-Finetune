@@ -1,0 +1,149 @@
+{
+  "os":  "Linux-5.14.0-284.25.1.el9_2.x86_64-x86_64-with-glibc2.31",
+  "python":  "CPython 3.11.14",
+  "startedAt":  "2025-11-11T08:01:21.720384Z",
+  "args":  [
+    "--deepspeed",
+    "./scripts/zero3.json",
+    "--model_name_or_path",
+    "/mnt/afs/jingjinhao/project/Qwen3-VL/qwen-vl-finetune/Qwen3-VL-8B-Thinking",
+    "--dataset_use",
+    "MathGeo",
+    "--data_flatten",
+    "True",
+    "--tune_mm_vision",
+    "False",
+    "--tune_mm_mlp",
+    "False",
+    "--tune_mm_llm",
+    "True",
+    "--bf16",
+    "--output_dir",
+    "./models_251112/qwen3vl-8B-Thinking-sft",
+    "--num_train_epochs",
+    "3",
+    "--per_device_train_batch_size",
+    "1",
+    "--per_device_eval_batch_size",
+    "2",
+    "--gradient_accumulation_steps",
+    "4",
+    "--max_pixels",
+    "50176",
+    "--min_pixels",
+    "784",
+    "--eval_strategy",
+    "no",
+    "--save_strategy",
+    "steps",
+    "--save_steps",
+    "1000",
+    "--save_total_limit",
+    "1",
+    "--learning_rate",
+    "2e-7",
+    "--weight_decay",
+    "0",
+    "--warmup_ratio",
+    "0.03",
+    "--max_grad_norm",
+    "1",
+    "--lr_scheduler_type",
+    "cosine",
+    "--logging_steps",
+    "1",
+    "--model_max_length",
+    "32768",
+    "--gradient_checkpointing",
+    "True",
+    "--dataloader_num_workers",
+    "4",
+    "--run_name",
+    "qwen3vl-8B-Thinking-sft",
+    "--report_to",
+    "wandb"
+  ],
+  "program":  "/mnt/afs/jingjinhao/project/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py",
+  "codePath":  "qwenvl/train/train_qwen.py",
+  "codePathLocal":  "qwenvl/train/train_qwen.py",
+  "git":  {
+    "remote":  "https://github.com/QwenLM/Qwen3-VL.git"
+  },
+  "email":  "kawakamitomie56@gmail.com",
+  "root":  "/mnt/afs/jingjinhao/project/Qwen3-VL/qwen-vl-finetune",
+  "host":  "pt-8d69ac6ed3a843848ed5a8dbcf9b1b64-worker-0",
+  "executable":  "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/bin/python3.11",
+  "cpu_count":  64,
+  "cpu_count_logical":  128,
+  "gpu":  "NVIDIA H100 80GB HBM3",
+  "gpu_count":  8,
+  "disk":  {
+    "/":  {
+      "total":  "5153960755200",
+      "used":  "1454080"
+    }
+  },
+  "memory":  {
+    "total":  "2163642122240"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA H100 80GB HBM3",
+      "memoryTotal":  "85520809984",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-69cfe105-f8a9-0aef-3891-05ef0f06189f"
+    },
+    {
+      "name":  "NVIDIA H100 80GB HBM3",
+      "memoryTotal":  "85520809984",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-d821d554-3ac7-efe0-e895-f37692770b1c"
+    },
+    {
+      "name":  "NVIDIA H100 80GB HBM3",
+      "memoryTotal":  "85520809984",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-1bdb3e71-9202-ac10-ba10-5518e2149243"
+    },
+    {
+      "name":  "NVIDIA H100 80GB HBM3",
+      "memoryTotal":  "85520809984",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-28968111-20f7-13d0-a068-e044d2c2ea89"
+    },
+    {
+      "name":  "NVIDIA H100 80GB HBM3",
+      "memoryTotal":  "85520809984",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-0f6ab541-6a47-c237-1e1f-8c7026f41d8b"
+    },
+    {
+      "name":  "NVIDIA H100 80GB HBM3",
+      "memoryTotal":  "85520809984",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-53505d9a-ecaf-3ece-7b04-89512383b5d8"
+    },
+    {
+      "name":  "NVIDIA H100 80GB HBM3",
+      "memoryTotal":  "85520809984",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-d1df5da0-cd13-28df-1dd7-699086254581"
+    },
+    {
+      "name":  "NVIDIA H100 80GB HBM3",
+      "memoryTotal":  "85520809984",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-ca8939fa-f7ce-d26b-9905-db4f9878d174"
+    }
+  ],
+  "cudaVersion":  "12.4",
+  "writerId":  "02yb8ofz97ij6vbs8tfrmjxltbx48jgu"
+}

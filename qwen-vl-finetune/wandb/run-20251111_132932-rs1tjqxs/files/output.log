@@ -1,0 +1,80 @@
+  0%|                                                                                                                        | 0/111 [00:00<?, ?it/s]/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+Traceback (most recent call last):
+  File "/mnt/afs/jingjinhao/project/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 206, in <module>
+    train(attn_implementation="flash_attention_2")
+  File "/mnt/afs/jingjinhao/project/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 195, in train
+    trainer.train()
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/transformers/trainer.py", line 4071, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/accelerate/accelerator.py", line 2732, in backward
+    self.deepspeed_engine_wrapped.backward(loss, sync_gradients=self.sync_gradients, **kwargs)
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/accelerate/utils/deepspeed.py", line 270, in backward
+    self.engine.backward(loss, **kwargs)
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+    ret_val = func(*args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2249, in backward
+    self._do_optimizer_backward(loss, retain_graph)
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2195, in _do_optimizer_backward
+    self.optimizer.backward(loss, retain_graph=retain_graph)
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+    ret_val = func(*args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/runtime/zero/stage3.py", line 2295, in backward
+    self.loss_scaler.backward(loss.float(), retain_graph=retain_graph)
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/runtime/fp16/loss_scaler.py", line 65, in backward
+    scaled_loss.backward(retain_graph=retain_graph)
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/torch/_tensor.py", line 626, in backward
+    torch.autograd.backward(
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/torch/autograd/__init__.py", line 347, in backward
+    _engine_run_backward(
+  File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/torch/autograd/graph.py", line 823, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.62 GiB. GPU 0 has a total capacity of 79.32 GiB of which 19.80 GiB is free. Process 2256566 has 59.51 GiB memory in use. Of the allocated memory 52.11 GiB is allocated by PyTorch, and 4.01 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/mnt/afs/jingjinhao/project/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 206, in <module>
+[rank0]:     train(attn_implementation="flash_attention_2")
+[rank0]:   File "/mnt/afs/jingjinhao/project/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 195, in train
+[rank0]:     trainer.train()
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/transformers/trainer.py", line 2325, in train
+[rank0]:     return inner_training_loop(
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+[rank0]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank0]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/transformers/trainer.py", line 4071, in training_step
+[rank0]:     self.accelerator.backward(loss, **kwargs)
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/accelerate/accelerator.py", line 2732, in backward
+[rank0]:     self.deepspeed_engine_wrapped.backward(loss, sync_gradients=self.sync_gradients, **kwargs)
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/accelerate/utils/deepspeed.py", line 270, in backward
+[rank0]:     self.engine.backward(loss, **kwargs)
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+[rank0]:     ret_val = func(*args, **kwargs)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2249, in backward
+[rank0]:     self._do_optimizer_backward(loss, retain_graph)
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2195, in _do_optimizer_backward
+[rank0]:     self.optimizer.backward(loss, retain_graph=retain_graph)
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+[rank0]:     ret_val = func(*args, **kwargs)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/runtime/zero/stage3.py", line 2295, in backward
+[rank0]:     self.loss_scaler.backward(loss.float(), retain_graph=retain_graph)
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/deepspeed/runtime/fp16/loss_scaler.py", line 65, in backward
+[rank0]:     scaled_loss.backward(retain_graph=retain_graph)
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/torch/_tensor.py", line 626, in backward
+[rank0]:     torch.autograd.backward(
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/torch/autograd/__init__.py", line 347, in backward
+[rank0]:     _engine_run_backward(
+[rank0]:   File "/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/torch/autograd/graph.py", line 823, in _engine_run_backward
+[rank0]:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.62 GiB. GPU 0 has a total capacity of 79.32 GiB of which 19.80 GiB is free. Process 2256566 has 59.51 GiB memory in use. Of the allocated memory 52.11 GiB is allocated by PyTorch, and 4.01 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

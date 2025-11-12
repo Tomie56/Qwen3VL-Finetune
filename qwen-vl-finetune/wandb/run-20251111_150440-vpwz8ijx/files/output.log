@@ -1,0 +1,31 @@
+  0%|                                                                                                                        | 0/441 [00:00<?, ?it/s]/mnt/afs2/jingjinhao/miniconda3/envs/qwen3vl/lib/python3.11/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+  6%|██████▏                                                                                                      | 25/441 [06:23<1:24:14, 12.15s/it]
+{'loss': 0.2981, 'grad_norm': 1.4120431703089116, 'learning_rate': 0.0, 'epoch': 0.01}
+{'loss': 0.2697, 'grad_norm': 1.3291621131349547, 'learning_rate': 1.4285714285714284e-08, 'epoch': 0.01}
+{'loss': 0.2849, 'grad_norm': 1.4000517952261615, 'learning_rate': 2.857142857142857e-08, 'epoch': 0.02}
+[2025-11-11 15:06:52,733] [WARNING] [stage3.py:2150:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 0.2965, 'grad_norm': 1.3303984020134059, 'learning_rate': 4.285714285714285e-08, 'epoch': 0.03}
+{'loss': 0.274, 'grad_norm': 1.4813125044822832, 'learning_rate': 5.714285714285714e-08, 'epoch': 0.03}
+{'loss': 0.2786, 'grad_norm': 1.4543144362410736, 'learning_rate': 7.142857142857142e-08, 'epoch': 0.04}
+{'loss': 0.2901, 'grad_norm': 1.5828096984420528, 'learning_rate': 8.57142857142857e-08, 'epoch': 0.05}
+{'loss': 0.291, 'grad_norm': 1.266942016701609, 'learning_rate': 1e-07, 'epoch': 0.05}
+{'loss': 0.2696, 'grad_norm': 1.3050779716457899, 'learning_rate': 1.1428571428571427e-07, 'epoch': 0.06}
+{'loss': 0.2773, 'grad_norm': 1.3010509936377073, 'learning_rate': 1.2857142857142858e-07, 'epoch': 0.07}
+{'loss': 0.2859, 'grad_norm': 1.391734793575655, 'learning_rate': 1.4285714285714285e-07, 'epoch': 0.08}
+{'loss': 0.2939, 'grad_norm': 1.5918337862456235, 'learning_rate': 1.5714285714285714e-07, 'epoch': 0.08}
+{'loss': 0.2895, 'grad_norm': 1.861380554779989, 'learning_rate': 1.714285714285714e-07, 'epoch': 0.09}
+{'loss': 0.2849, 'grad_norm': 1.5718199834259439, 'learning_rate': 1.8571428571428572e-07, 'epoch': 0.1}
+{'loss': 0.2924, 'grad_norm': 1.49815080448283, 'learning_rate': 2e-07, 'epoch': 0.1}
+{'loss': 0.2906, 'grad_norm': 1.3849525573545731, 'learning_rate': 1.9999729347501482e-07, 'epoch': 0.11}
+{'loss': 0.2846, 'grad_norm': 1.5698758237811543, 'learning_rate': 1.9998917404656487e-07, 'epoch': 0.12}
+{'loss': 0.2916, 'grad_norm': 1.5324174373615407, 'learning_rate': 1.9997564215415882e-07, 'epoch': 0.12}
+[2025-11-11 15:09:51,061] [WARNING] [stage3.py:2150:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 0.2708, 'grad_norm': 1.3155296255434261, 'learning_rate': 1.9995669853028483e-07, 'epoch': 0.13}
+{'loss': 0.2722, 'grad_norm': 1.3346080578185329, 'learning_rate': 1.999323442003707e-07, 'epoch': 0.14}
+[2025-11-11 15:10:17,494] [WARNING] [stage3.py:2150:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 0.2662, 'grad_norm': 1.217076201106991, 'learning_rate': 1.9990258048272847e-07, 'epoch': 0.14}
+{'loss': 0.2809, 'grad_norm': 1.4436011647068143, 'learning_rate': 1.9986740898848305e-07, 'epoch': 0.15}
+{'loss': 0.28, 'grad_norm': 1.355507547501467, 'learning_rate': 1.99826831621485e-07, 'epoch': 0.16}
+{'loss': 0.2979, 'grad_norm': 1.4173352891734123, 'learning_rate': 1.9978085057820747e-07, 'epoch': 0.16}
+{'loss': 0.2864, 'grad_norm': 1.2584742350312441, 'learning_rate': 1.997294683476273e-07, 'epoch': 0.17}

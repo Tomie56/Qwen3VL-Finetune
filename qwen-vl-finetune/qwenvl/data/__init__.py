@@ -26,12 +26,23 @@ VIDEOCHATGPT = {
     "data_path": "PATH_TO_VIDEOCHATGPT_DATA",
 }
 
+MATHGEO = {
+    "annotation_path": "/mnt/afs/jingjinhao/project/GeoChain/MathGeo/A500_v2/output/A500_v2_level_judged_per10.json",
+    "data_path": "/mnt/afs/jingjinhao/project/GeoChain/MathGeo",  # Can be empty if paths are in annotations
+}
+
+MATHGEO100 = {
+    "annotation_path": "/mnt/afs/jingjinhao/project/GeoChain/MathGeo/A500_v2/output/A500_v2_level_judged.json",
+    "data_path": "/mnt/afs/jingjinhao/project/GeoChain/MathGeo",  # Can be empty if paths are in annotations
+}
+
 data_dict = {
-    "cambrian_737k": CAMBRIAN_737K,
-    "cambrian_737k_pack": CAMBRIAN_737K_PACK,
-    "mp_doc": MP_DOC,
-    "clevr_mc": CLEVR_MC,
-    "videochatgpt": VIDEOCHATGPT,
+    # "cambrian_737k": CAMBRIAN_737K,
+    # "cambrian_737k_pack": CAMBRIAN_737K_PACK,
+    # "mp_doc": MP_DOC,
+    # "clevr_mc": CLEVR_MC,
+    # "videochatgpt": VIDEOCHATGPT,
+    "MathGeo": MATHGEO100
 }
 
 
@@ -44,9 +55,11 @@ def parse_sampling_rate(dataset_name):
 
 def data_list(dataset_names):
     config_list = []
+    print("Dataset names:", dataset_names)
     for dataset_name in dataset_names:
         sampling_rate = parse_sampling_rate(dataset_name)
         dataset_name = re.sub(r"%(\d+)$", "", dataset_name)
+        print("Dataset name after removing sampling rate:", dataset_name)
         if dataset_name in data_dict.keys():
             config = data_dict[dataset_name].copy()
             config["sampling_rate"] = sampling_rate

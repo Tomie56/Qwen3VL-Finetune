@@ -1,0 +1,6 @@
+{"time":"2025-11-07T16:31:36.111301603+08:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-07T16:31:36.484637898+08:00","level":"INFO","msg":"stream: created new stream","id":"tlb2vdns"}
+{"time":"2025-11-07T16:31:36.48493526+08:00","level":"INFO","msg":"handler: started","stream_id":"tlb2vdns"}
+{"time":"2025-11-07T16:31:36.488836973+08:00","level":"INFO","msg":"stream: started","id":"tlb2vdns"}
+{"time":"2025-11-07T16:31:36.48884777+08:00","level":"INFO","msg":"writer: started","stream_id":"tlb2vdns"}
+{"time":"2025-11-07T16:31:36.488859974+08:00","level":"INFO","msg":"sender: started","stream_id":"tlb2vdns"}

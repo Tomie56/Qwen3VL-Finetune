@@ -12,7 +12,7 @@ deepspeed=./scripts/zero3.json
 llm=Qwen/Qwen3-VL-4B-Instruct  # Using HuggingFace model ID
 
 # Training hyperparameters
-lr=1e-5
+lr=1e-6
 batch_size=4
 grad_accum_steps=4
 
@@ -57,6 +57,7 @@ args="
     --gradient_checkpointing True \
     --dataloader_num_workers 4 \
     --run_name ${run_name} \
+    --lora_enable False \
     --report_to wandb"
 
 # Launch training
